@@ -1,0 +1,24 @@
+# Entornos virtuales
+venv/
+env/
+
+# Variables de entorno (¡Muy importante para no filtrar contraseñas!)
+.env
+.flaskenv
+
+# Archivos compilados de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Archivos de instancia de Flask (suele contener configuraciones o bases de datos locales)
+instance/
+
+# Bases de datos de desarrollo
+*.sqlite3
+*.db
+
+# Archivos ocultos del sistema operativo (Mac/Windows)
+.DS_Store
+Thumbs.db
